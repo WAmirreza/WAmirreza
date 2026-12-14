@@ -7,3 +7,6 @@ i dont speak german! im here for money MONEY!
 
 
 new team-mate: AI ( DeepSeek-V3 FOREVER BTW )
+
+
+i dont trust none of them btw!
